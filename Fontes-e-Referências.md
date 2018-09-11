@@ -2,3 +2,4 @@ Nesta Wiki, estão localizadas todas as fontes importantes que consultamos para 
 
 * https://www.speech.kth.se/broker/usingJava/index.html
 * http://www.kircher-schwanninger.de/michael/publications/BrokerRevisited.pdf
+* https://www.youtube.com/watch?v=drOspfook0I
